@@ -1,0 +1,10 @@
+STUDENT PROFILE
+----------------------------
+Name: Sneha Kumari
+Roll No: 2501060163
+Course: BCA
+University: KR Mangalam University
+City: Gurgon
+Age: 18
+Hobby: Reading Books
+----------------------------
